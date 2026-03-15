@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="description" content="Website resmi Kelas IX C SMP Negeri 1 Panggang">
+<meta name="theme-color" content="#0a0a0f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kelas 9C">
+<title>Kelas IX C — SMP Negeri 1 Panggang</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- UPDATE 5: Font "Sans" = IBM Plex Sans untuk judul, Plus Jakarta Sans untuk body -->
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script>
+/* LOADING FAILSAFE */
+(function(){
+  var t=setTimeout(function(){var e=document.getElementById('ls');if(e)e.style.cssText='display:none!important';},3000);
+  window.addEventListener('load',function(){clearTimeout(t);setTimeout(function(){var e=document.getElementById('ls');if(e)e.style.cssText='display:none!important';},500);});
+})();
+</script>
+
+<style>
+:root{
+  --c0:#0a0a0f;--c1:#0f0f1a;--c2:#1a1a2e;
+  --glass:rgba(15,15,30,.8);--glass2:rgba(20,20,45,.72);
+  --border:rgba(255,255,255,.08);--border2:rgba(0,212,255,.25);
+  --p:#00d4ff;--pa:#9d4edd;--ps:#ff6b6b;--pg:#00ff88;
+  --gp:linear-gradient(135deg,#00d4ff,#9d4edd);
+  --tw:#fff;--tm:rgba(255,255,255,.7);--td:rgba(255,255,255,.4);
+  --r:22px;--rl:32px;
+  --blur:blur(20px) saturate(180%);
+  --t:all .3s cubic-bezier(.175,.885,.32,1.275);
+  --bnav-h:4.5rem;--safe-b:env(safe-area-inset-bottom,0px);
+  /* UPDATE 5: Font Sans untuk judul */
+  --font-title:'IBM Plex Sans',sans-serif;
+  --font-body:'Plus Jakarta Sans',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;font-size:14px}
+@media(min-width:768px){html{font-size:16px}}
+body{
+  font-family:var(--font-body);
+  background:var(--c0);color:var(--tw);
+  min-height:100vh;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:calc(var(--bnav-h) + var(--safe-b) + 1rem);
+}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+/* ── BACKGROUND ── */
+#bgCanvas{position:fixed;inset:0;z-index:-2;pointer-events:none}
+.aura-bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aura-1{position:absolute;top:-15%;left:-10%;width:55%;height:55%;background:radial-gradient(circle,rgba(0,212,255,.12),transparent 65%);filter:blur(90px);animation:am1 22s ease-in-out infinite alternate}
+.aura-2{position:absolute;bottom:-15%;right:-10%;width:55%;height:55%;background:radial-gradient(circle,rgba(157,78,221,.12),transparent 65%);filter:blur(90px);animation:am1 18s ease-in-out infinite alternate-reverse}
+.aura-3{position:absolute;top:40%;left:25%;width:50%;height:50%;background:radial-gradient(circle,rgba(255,107,107,.06),transparent 65%);filter:blur(110px);animation:am2 25s ease-in-out infinite alternate}
+.aura-4{position:absolute;top:5%;right:15%;width:40%;height:40%;background:radial-gradient(circle,rgba(0,255,136,.07),transparent 60%);filter:blur(80px);animation:am1 20s ease-in-out infinite}
+@keyframes am1{0%{transform:translate(0,0) scale(1)}50%{transform:translate(8%,10%) scale(1.08)}100%{transform:translate(-5%,5%) scale(.95)}}
+@keyframes am2{0%{transform:translate(0,0)}50%{transform:translate(6%,8%)}100%{transform:translate(-7%,4%)}}
+
+/* ── LOADING ── */
+#ls{position:fixed;inset:0;z-index:9999;background:linear-gradient(135deg,var(--c0),var(--c2));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.75rem;animation:lshide .5s ease 2.8s forwards}
+@keyframes lshide{to{opacity:0;visibility:hidden;pointer-events:none}}
+.ls-icon{width:110px;height:110px;background:var(--gp);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:3rem;box-shadow:0 0 80px rgba(0,212,255,.5);animation:float 2.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+.ls-title{font-family:var(--font-title);font-size:2rem;font-weight:800;background:var(--gp);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:.04em}
+.ls-bar-wrap{width:min(280px,70vw);height:5px;background:rgba(255,255,255,.1);border-radius:4px;overflow:hidden}
+.ls-bar{height:100%;background:var(--gp);width:0;transition:width .2s ease}
+.ls-text{font-size:.85rem;color:var(--td);letter-spacing:.15em}
+
+/* ── BOTTOM NAV ── */
+.bnav{
+  position:fixed;bottom:1.25rem;left:.875rem;right:.875rem;z-index:600;
+  height:var(--bnav-h);
+  background:rgba(10,10,20,.75);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);
+  border:1px solid var(--border);border-radius:26px;
+  display:flex;justify-content:space-around;align-items:stretch;padding:0 .5rem;
+  box-shadow:0 15px 50px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.05) inset;
+}
+.bn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.22rem;color:var(--td);transition:all .2s;font-size:.58rem;letter-spacing:.04em;font-weight:700;text-transform:uppercase;padding:.35rem .1rem;border-radius:18px}
+.bn.active{color:var(--p);background:rgba(0,212,255,.1);transform:translateY(-2px)}
+.bn:active{transform:scale(.9)}
+.bn i{font-size:1.4rem;line-height:1}
+
+/* ── PAGE ── */
+.page{display:none;min-height:100vh;padding-top:1rem;padding-bottom:2rem}
+.page.active{display:block;animation:pin .35s cubic-bezier(.175,.885,.32,1.275)}
+@keyframes pin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1rem}
+@media(min-width:640px){.wrap{padding:0 1.5rem}}
+
+/* ── SECTION TITLE ── */
+/* UPDATE 5: font judul = IBM Plex Sans (Sans) */
+.sec-head{text-align:center;margin-bottom:2.25rem;padding-top:1.25rem}
+.sec-head h2{font-family:var(--font-title);font-size:clamp(1.8rem,6vw,3rem);font-weight:800;background:var(--gp);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.5rem;letter-spacing:-.01em}
+.sec-head p{color:var(--tm);font-size:.95rem;max-width:560px;margin:0 auto;line-height:1.7}
+.sec-line{width:90px;height:4px;background:var(--gp);border-radius:4px;margin:.6rem auto 0}
+
+/* ── GLASS CARD ── */
+.glass-card{background:var(--glass2);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--border);border-radius:var(--r);box-shadow:0 10px 40px rgba(0,0,0,.4),0 1px 0 rgba(255,255,255,.05) inset;transition:transform .35s cubic-bezier(.175,.885,.32,1.275),border-color .3s,box-shadow .3s}
+.glass-card:hover{transform:translateY(-5px) scale(1.01);border-color:var(--border2);box-shadow:0 20px 55px rgba(0,212,255,.2),0 1px 0 rgba(255,255,255,.08) inset}
+
+/* ── HERO ── */
+.hero{min-height:92svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1rem;position:relative}
+.hero-photo{width:min(210px,52vw);height:min(210px,52vw);border-radius:50%;object-fit:cover;border:4px solid rgba(0,212,255,.5);box-shadow:0 0 70px rgba(0,212,255,.4);margin:0 auto 1.5rem;animation:float 4s ease-in-out infinite}
+/* UPDATE 5: hero h1 pakai font-title */
+.hero h1{font-family:var(--font-title);font-size:clamp(2.6rem,12vw,5.5rem);font-weight:800;line-height:1.1;margin-bottom:.9rem}
+.hero h1 .grd{background:var(--gp);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{color:var(--tm);font-size:clamp(.9rem,3vw,1.15rem);margin-bottom:1.75rem;line-height:1.7;max-width:520px;margin-left:auto;margin-right:auto}
+.hero-stats{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem}
+.hstat{background:var(--glass2);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--border);border-radius:18px;padding:1rem 1.6rem;text-align:center;min-width:90px;transition:var(--t)}
+.hstat:hover{transform:translateY(-3px);border-color:var(--border2)}
+.hstat-n{font-family:var(--font-title);font-size:2rem;font-weight:800;color:var(--p);line-height:1}
+.hstat-l{font-size:.68rem;color:var(--td);margin-top:.2rem;letter-spacing:.06em;text-transform:uppercase}
+.hero-btns{display:flex;gap:.875rem;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:.9rem;letter-spacing:.03em;padding:.85rem 2rem;border-radius:55px;transition:var(--t);cursor:pointer;border:none}
+.btn:active{transform:scale(.94)}
+.btn-pri{background:var(--gp);color:#fff;box-shadow:0 8px 28px rgba(0,212,255,.4)}
+.btn-pri:hover{opacity:.92;transform:translateY(-4px);box-shadow:0 14px 38px rgba(0,212,255,.6)}
+.btn-out{background:transparent;border:2px solid rgba(0,212,255,.6);color:var(--p)}
+.btn-out:hover{background:rgba(0,212,255,.12);transform:translateY(-4px)}
+
+/* ── MEMBER GRID ── */
+.member-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:1rem}
+@media(min-width:480px){.member-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1.2rem}}
+@media(min-width:768px){.member-grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1.5rem}}
+.member-card{background:var(--glass2);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;cursor:pointer;transition:transform .35s cubic-bezier(.175,.885,.32,1.275),border-color .3s,box-shadow .3s}
+.member-card:hover{transform:translateY(-7px) scale(1.02);border-color:rgba(0,212,255,.4);box-shadow:0 18px 48px rgba(0,212,255,.22)}
+.mc-photo-wrap{position:relative;overflow:hidden;aspect-ratio:1}
+.mc-photo{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.member-card:hover .mc-photo{transform:scale(1.1)}
+.mc-frame{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,20,.8),transparent 65%)}
+.mc-no{position:absolute;top:.55rem;right:.55rem;background:rgba(0,0,0,.75);backdrop-filter:blur(6px);color:var(--p);font-size:.68rem;font-weight:700;padding:.2rem .55rem;border-radius:8px}
+.mc-body{padding:.7rem .6rem}
+.mc-name{font-size:.75rem;font-weight:700;color:var(--tw);line-height:1.35;margin-bottom:.2rem}
+.mc-role{font-size:.68rem;color:var(--p);font-weight:600}
+.mc-role.ketua{color:#ffd700}.mc-role.wakil{color:#00e5ff}.mc-role.sekret{color:#00ff88}.mc-role.bendahara{color:#ff9800}.mc-role.dev{color:#c084fc}
+
+/* ── GALLERY GRID ── */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.875rem}
+@media(min-width:480px){.gallery-grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1.1rem}}
+@media(min-width:768px){.gallery-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.35rem}}
+
+/* UPDATE 6: Gallery item clickable → lightbox */
+.gallery-item{background:var(--glass2);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--border);border-radius:22px;overflow:hidden;cursor:pointer;transition:transform .35s cubic-bezier(.175,.885,.32,1.275),border-color .3s,box-shadow .3s;display:flex;flex-direction:column}
+.gallery-item:hover{transform:scale(1.03) rotate(.5deg);border-color:var(--border2);box-shadow:0 18px 48px rgba(0,212,255,.22)}
+.gi-head{position:relative;overflow:hidden;aspect-ratio:4/3;flex-shrink:0}
+.gi-img{width:100%;height:100%;object-fit:cover;transition:transform .5s;display:block}
+.gallery-item:hover .gi-img{transform:scale(1.08)}
+/* Live video hover */
+.gi-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s;z-index:2}
+.gallery-item:hover .gi-video{opacity:1}
+.gallery-item:hover .gi-img{opacity:0}
+/* Play overlay icon */
+.gi-play-icon{position:absolute;inset:0;z-index:3;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .25s}
+.gallery-item:hover .gi-play-icon{opacity:1}
+.gi-play-icon i{font-size:2.5rem;color:rgba(255,255,255,.9);text-shadow:0 0 20px rgba(0,0,0,.6)}
+.gi-cat{position:absolute;top:.55rem;left:.55rem;z-index:4;font-size:.62rem;font-weight:700;padding:.22rem .65rem;border-radius:50px;backdrop-filter:blur(8px);letter-spacing:.06em;text-transform:uppercase}
+.gi-cat-umum{background:rgba(0,212,255,.9);color:#000}.gi-cat-eskul{background:rgba(157,78,221,.9);color:#fff}.gi-cat-ujian{background:rgba(255,152,0,.9);color:#000}.gi-cat-wisata{background:rgba(0,255,136,.9);color:#000}.gi-cat-kegiatan{background:rgba(255,107,107,.9);color:#fff}.gi-cat-prestasi{background:rgba(255,215,0,.95);color:#000}
+.gi-live-badge{position:absolute;bottom:.55rem;right:.55rem;z-index:4;background:linear-gradient(90deg,#ff4b2b,#ff416c);color:#fff;font-size:.62rem;font-weight:700;padding:.25rem .75rem;border-radius:50px;letter-spacing:.06em;animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:.9;transform:scale(1)}50%{opacity:1;transform:scale(1.05)}}
+.gi-body{padding:.75rem .7rem;flex:1}
+.gi-title{font-size:.78rem;font-weight:700;color:var(--tw);line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gi-desc{font-size:.68rem;color:var(--td);margin-top:.2rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.5}
+.gi-foot{padding:.55rem .7rem;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.gi-date{font-size:.62rem;color:var(--td);display:flex;align-items:center;gap:.25rem}
+.gi-tag{font-size:.58rem;padding:.18rem .55rem;border-radius:50px;font-weight:600}
+
+/* ── JADWAL ── */
+.jadwal-table{width:100%;border-collapse:collapse}
+.jadwal-table th{background:rgba(0,212,255,.1);color:var(--p);padding:.7rem 1rem;text-align:left;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;border-bottom:1px solid var(--border);white-space:nowrap}
+.jadwal-table td{padding:.65rem 1rem;border-bottom:1px solid rgba(255,255,255,.04);font-size:.82rem;vertical-align:middle}
+.jadwal-table tr:last-child td{border-bottom:none}
+.jadwal-table tbody tr:hover td{background:rgba(255,255,255,.025)}
+.jtime{font-size:.72rem;color:var(--p);font-weight:700;white-space:nowrap}
+.jbreak td{color:rgba(255,255,255,.35);font-style:italic}
+.today-badge{background:var(--gp);color:#fff;font-size:.58rem;font-weight:700;padding:.12rem .45rem;border-radius:4px;margin-left:.4rem}
+
+/* ── LAGU PAGE ── */
+.lagu-empty{text-align:center;padding:3rem 1rem;color:var(--td)}
+.lagu-item{background:var(--glass2);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border:1px solid var(--border);border-radius:20px;padding:1rem 1.1rem;margin-bottom:.875rem;display:flex;align-items:center;gap:1rem;transition:var(--t)}
+.lagu-item:hover{border-color:var(--border2);transform:translateX(3px)}
+.lagu-vinyl{width:52px;height:52px;border-radius:50%;flex-shrink:0;background:conic-gradient(#1a0a2e 0deg,#0a0a1e 30deg,#1a0a2e 60deg,#0d0d2e 90deg,#1a0a2e 120deg,#0a0a1e 150deg,#1a0a2e 180deg,#0d0d2e 210deg,#1a0a2e 240deg,#0a0a1e 270deg,#1a0a2e 300deg,#0d0d2e 330deg,#1a0a2e 360deg);border:2px solid rgba(0,212,255,.25);box-shadow:0 0 12px rgba(0,212,255,.2);position:relative;cursor:pointer;transition:transform .2s}
+.lagu-vinyl:hover{transform:scale(1.1)}
+.lagu-vinyl::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:14px;height:14px;border-radius:50%;background:radial-gradient(circle,#fff,var(--p),rgba(0,0,20,.8));box-shadow:0 0 8px rgba(0,212,255,.8)}
+.lagu-vinyl.playing{animation:vspin 3s linear infinite}
+@keyframes vspin{to{transform:rotate(360deg)}}
+.lagu-info{flex:1;min-width:0}
+.lagu-title{font-family:var(--font-title);font-size:.88rem;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lagu-artist{font-size:.72rem;color:var(--tm);margin-top:.15rem}
+.lagu-by{font-size:.62rem;color:var(--p);margin-top:.1rem}
+/* Inline audio progress */
+.lagu-progress-wrap{height:3px;background:rgba(255,255,255,.1);border-radius:2px;margin-top:.5rem;overflow:hidden}
+.lagu-progress-fill{height:100%;background:var(--gp);width:0;transition:width .4s linear;border-radius:2px}
+.lagu-btn{width:36px;height:36px;border-radius:50%;background:var(--gp);color:#fff;border:none;display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;cursor:pointer;box-shadow:0 4px 14px rgba(0,212,255,.4);transition:var(--t)}
+.lagu-btn:hover{transform:scale(1.12);box-shadow:0 6px 18px rgba(0,212,255,.6)}
+
+/* UPDATE 3: Vinyl Music Player - draggable */
+.music-player{
+  position:fixed;z-index:550;
+  background:rgba(10,10,25,.9);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);
+  border:1px solid rgba(0,212,255,.22);border-radius:18px;
+  padding:.65rem .9rem;display:flex;align-items:center;gap:.65rem;
+  box-shadow:0 14px 48px rgba(0,0,0,.6),0 0 25px rgba(0,212,255,.1);
+  bottom:calc(var(--bnav-h) + var(--safe-b) + 2rem);right:.875rem;
+  cursor:grab;user-select:none;min-width:170px;
+  transition:box-shadow .3s,border-color .3s;
+}
+.music-player:hover{box-shadow:0 18px 55px rgba(0,0,0,.7),0 0 35px rgba(0,212,255,.18);border-color:rgba(0,212,255,.38)}
+.music-player.dragging{cursor:grabbing;transition:none}
+/* Vinyl disc */
+.vinyl-disc{width:50px;height:50px;border-radius:50%;flex-shrink:0;position:relative;overflow:hidden;background:conic-gradient(#1a0a2e 0deg,#0a0a1e 30deg,#1a0a2e 60deg,#0d0d2e 90deg,#1a0a2e 120deg,#0a0a1e 150deg,#1a0a2e 180deg,#0d0d2e 210deg,#1a0a2e 240deg,#0a0a1e 270deg,#1a0a2e 300deg,#0d0d2e 330deg,#1a0a2e 360deg);border:2px solid rgba(0,212,255,.28);box-shadow:0 0 14px rgba(0,212,255,.3)}
+.vinyl-disc::before{content:'';position:absolute;inset:5px;border-radius:50%;background:conic-gradient(rgba(0,212,255,.3) 0deg,rgba(157,78,221,.3) 120deg,rgba(0,212,255,.3) 240deg,rgba(157,78,221,.3) 360deg);animation:vspin 4s linear infinite paused}
+.vinyl-disc::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:13px;height:13px;border-radius:50%;background:radial-gradient(circle,#fff,var(--p),rgba(0,0,20,.8));box-shadow:0 0 7px rgba(0,212,255,.8);z-index:2}
+.vinyl-disc.playing::before{animation-play-state:running}
+.music-info{flex:1;min-width:0}
+.music-info .song-name{color:var(--tw);font-weight:700;display:block;font-size:.76rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:.1rem}
+.music-info .song-hint{color:var(--td);font-size:.62rem}
+.music-progress{height:2px;background:rgba(255,255,255,.1);border-radius:1px;margin-top:.35rem;overflow:hidden}
+.music-progress-fill{height:100%;background:var(--gp);width:0;transition:width .5s linear;border-radius:1px}
+.music-btn{width:32px;height:32px;border-radius:50%;background:var(--gp);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;border:none;cursor:pointer;box-shadow:0 4px 12px rgba(0,212,255,.4);transition:var(--t)}
+.music-btn:hover{transform:scale(1.12)}
+.music-collapse{width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:var(--td);font-size:.55rem;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:var(--t)}
+.music-collapse:hover{background:rgba(255,255,255,.14);color:var(--tw)}
+.music-player.mini .music-info,.music-player.mini .music-progress{display:none}
+
+/* ── SCROLL TOP ── */
+.scroll-top{position:fixed;z-index:550;bottom:calc(var(--bnav-h) + var(--safe-b) + 5.5rem);right:.875rem;width:48px;height:48px;border-radius:50%;background:var(--gp);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 8px 24px rgba(0,212,255,.45);cursor:pointer;opacity:0;pointer-events:none;transition:var(--t)}
+.scroll-top.show{opacity:1;pointer-events:all}
+.scroll-top:hover{transform:scale(1.12) rotate(360deg)}
+
+/* ── PWA BANNER ── */
+.pwa-banner{position:fixed;z-index:550;bottom:calc(var(--bnav-h) + var(--safe-b) + .75rem);left:.875rem;right:.875rem;max-width:400px;margin:0 auto;background:rgba(12,12,28,.95);border:1px solid rgba(0,212,255,.35);border-radius:22px;padding:.9rem 1.1rem;display:flex;align-items:center;gap:.875rem;box-shadow:0 14px 45px rgba(0,0,0,.6);transform:translateY(200%);transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.pwa-banner.show{transform:translateY(0)}
+.pwa-text strong{color:var(--p);font-size:.82rem;display:block;margin-bottom:.15rem}
+.pwa-text span{color:var(--td);font-size:.72rem}
+.pwa-install{background:var(--gp);color:#fff;border:none;padding:.45rem 1rem;border-radius:10px;font-size:.75rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.pwa-dismiss{background:transparent;border:none;color:var(--td);font-size:.68rem;cursor:pointer}
+
+/* ── TOAST ── */
+.toast{position:fixed;top:1.25rem;left:50%;transform:translateX(-50%) translateY(-1.5rem);background:rgba(10,10,20,.97);backdrop-filter:blur(18px);border:1px solid rgba(0,212,255,.4);color:var(--p);padding:.7rem 1.6rem;border-radius:50px;font-size:.82rem;font-weight:600;z-index:9000;opacity:0;pointer-events:none;transition:all .28s;white-space:nowrap;box-shadow:0 8px 28px rgba(0,0,0,.4)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ── FOOTER ── */
+.footer{background:rgba(15,15,25,.5);backdrop-filter:blur(10px);border-top:1px solid var(--border);padding:1.75rem 1rem;text-align:center;margin-top:1.5rem}
+.footer-brand{font-family:var(--font-title);font-size:1.2rem;font-weight:800;background:var(--gp);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.4rem;cursor:default;user-select:none}
+.footer-copy{font-size:.8rem;color:var(--td)}
+
+/* ── MEMBER MODAL — ENLARGED ── */
+.modal-bg{position:fixed;inset:0;z-index:800;background:rgba(0,0,0,.82);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);display:none;align-items:center;justify-content:center;padding:1rem;overflow-y:auto}
+.modal-bg.open{display:flex;animation:pin .22s ease}
+.modal-box{background:rgba(10,10,25,.98);border:1px solid var(--border2);border-radius:var(--rl);width:100%;max-width:30rem;max-height:88vh;overflow-y:auto;position:relative;animation:min .3s cubic-bezier(.34,1.56,.64,1)}
+@keyframes min{from{opacity:0;transform:scale(.88) translateY(1.5rem)}to{opacity:1;transform:none}}
+.modal-box::-webkit-scrollbar{width:3px}.modal-box::-webkit-scrollbar-thumb{background:rgba(0,212,255,.3);border-radius:2px}
+.modal-photo-wrap{position:relative;overflow:hidden;border-radius:var(--rl) var(--rl) 0 0}
+.modal-photo-wrap img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;transition:transform .5s}
+.modal-photo-wrap:hover img{transform:scale(1.04)}
+.modal-photo-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,25,.92) 0%,rgba(10,10,25,.15) 55%,transparent 100%)}
+.modal-photo-name{font-family:var(--font-title);position:absolute;bottom:1rem;left:1.25rem;right:1.25rem;z-index:2;font-size:1.4rem;font-weight:800;color:var(--tw);text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.modal-photo-role{font-size:.8rem;font-weight:600;padding:.22rem .7rem;border-radius:20px;display:inline-block;margin-top:.2rem;background:rgba(0,0,0,.55);backdrop-filter:blur(8px)}
+.modal-body{padding:1.25rem 1.5rem 1.5rem}
+.modal-info{display:flex;flex-direction:column;gap:.75rem}
+.mi{display:flex;gap:.75rem;align-items:flex-start;font-size:.88rem}
+.mi-k{color:var(--p);font-size:.72rem;font-weight:700;min-width:72px;padding-top:.1rem;letter-spacing:.04em;opacity:.8}
+.mi-v{color:var(--tm);flex:1;word-break:break-word;line-height:1.5}
+.modal-close{position:absolute;top:.75rem;right:.75rem;width:2.1rem;height:2.1rem;border-radius:50%;background:rgba(255,107,107,.2);border:1px solid rgba(255,107,107,.4);color:#ff6b6b;display:flex;align-items:center;justify-content:center;font-size:1rem;cursor:pointer;transition:var(--t)}
+.modal-close:hover{background:rgba(255,107,107,.4);transform:scale(1.12) rotate(90deg)}
+
+/* UPDATE 6: LIGHTBOX — foto/video membesar dengan deskripsi */
+.lightbox-bg{position:fixed;inset:0;z-index:850;background:rgba(0,0,0,.93);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);display:none;flex-direction:column;align-items:center;justify-content:center;padding:1rem;overflow-y:auto}
+.lightbox-bg.open{display:flex;animation:pin .25s ease}
+.lightbox-inner{width:100%;max-width:620px;animation:min .3s cubic-bezier(.34,1.56,.64,1)}
+.lightbox-media{width:100%;border-radius:18px;overflow:hidden;box-shadow:0 28px 75px rgba(0,0,0,.8);position:relative;background:var(--c2)}
+.lightbox-media img,.lightbox-media video{width:100%;max-height:68vh;object-fit:contain;display:block}
+/* UPDATE 6: Deskripsi di bawah media */
+.lightbox-desc{width:100%;margin-top:.875rem;background:rgba(12,12,28,.92);backdrop-filter:blur(18px);border:1px solid var(--border);border-radius:16px;padding:1rem 1.2rem}
+.lb-title{font-family:var(--font-title);font-size:1rem;font-weight:800;color:var(--tw);margin-bottom:.3rem}
+.lb-desc-text{font-size:.85rem;color:var(--tm);line-height:1.65;margin-bottom:.5rem}
+.lb-meta{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+.lb-date{font-size:.7rem;color:var(--td);display:flex;align-items:center;gap:.25rem}
+.lb-cat-tag{font-size:.66rem;padding:.18rem .6rem;border-radius:20px;font-weight:600}
+.lb-counter{font-size:.7rem;color:var(--td);margin-left:auto}
+.lightbox-close{position:fixed;top:1rem;right:1rem;z-index:860;width:2.4rem;height:2.4rem;border-radius:50%;background:rgba(255,107,107,.22);border:1px solid rgba(255,107,107,.45);color:#ff6b6b;display:flex;align-items:center;justify-content:center;font-size:1rem;cursor:pointer;transition:var(--t)}
+.lightbox-close:hover{background:rgba(255,107,107,.45);transform:scale(1.12) rotate(90deg)}
+.lb-nav{position:fixed;top:50%;transform:translateY(-50%);z-index:860;width:2.6rem;height:2.6rem;border-radius:50%;background:rgba(0,212,255,.15);border:1px solid rgba(0,212,255,.3);color:var(--p);display:flex;align-items:center;justify-content:center;font-size:1.1rem;cursor:pointer;transition:var(--t)}
+.lb-prev{left:.75rem}.lb-next{right:.75rem}
+.lb-nav:hover{background:rgba(0,212,255,.3);transform:translateY(-50%) scale(1.1)}
+</style>
+</head>
+<body>
+
+<!-- CANVAS + AURA BG -->
+<canvas id="bgCanvas"></canvas>
+<div class="aura-bg"><div class="aura-1"></div><div class="aura-2"></div><div class="aura-3"></div><div class="aura-4"></div></div>
+
+<!-- LOADING SCREEN -->
+<div id="ls">
+  <div class="ls-icon" id="secretTriggerLS">🎓</div>
+  <div class="ls-title">KELAS IX C</div>
+  <div class="ls-bar-wrap"><div class="ls-bar" id="lsBar"></div></div>
+  <div class="ls-text">MEMUAT WEBSITE KELAS...</div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- BOTTOM NAV -->
+<nav class="bnav">
+  <button class="bn active" data-page="home"><i class="fas fa-home"></i>BERANDA</button>
+  <button class="bn" data-page="anggota"><i class="fas fa-users"></i>ANGGOTA</button>
+  <button class="bn" data-page="galeri"><i class="fas fa-images"></i>GALERI</button>
+  <button class="bn" data-page="lagu"><i class="fas fa-music"></i>LAGU</button>
+  <button class="bn" data-page="jadwal"><i class="fas fa-calendar-alt"></i>JADWAL</button>
+  <button class="bn" data-page="info"><i class="fas fa-info-circle"></i>INFO</button>
+</nav>
+
+<!-- UPDATE 3: VINYL MUSIC PLAYER - draggable, built-in audio -->
+<div class="music-player" id="musicPlayer">
+  <div class="vinyl-disc" id="vinylDisc"></div>
+  <div class="music-info">
+    <span class="song-name" id="songName">Fond Memories</span>
+    <span class="song-hint" id="songHint">Ketuk untuk memutar</span>
+    <div class="music-progress"><div class="music-progress-fill" id="mpFill"></div></div>
+  </div>
+  <button class="music-btn" id="musicBtn" aria-label="Play/Pause"><i class="fas fa-play"></i></button>
+  <button class="music-collapse" id="musicCollapse" title="Perkecil">⬇</button>
+</div>
+<!-- UPDATE 3: Audio langsung dari catbox, loop -->
+<audio id="bgMusic" loop preload="none" src="https://files.catbox.moe/zdkr55.mp3"></audio>
+
+<!-- SCROLL TOP -->
+<button class="scroll-top" id="scrollTop" aria-label="Ke atas"><i class="fas fa-arrow-up"></i></button>
+
+<!-- PWA BANNER -->
+<div class="pwa-banner" id="pwaBanner">
+  <div style="font-size:2.5rem;flex-shrink:0">📱</div>
+  <div class="pwa-text"><strong>Instal Aplikasi Kelas 9C</strong><span>Akses lebih cepat dari layar utama</span></div>
+  <div style="display:flex;flex-direction:column;gap:.35rem;flex-shrink:0">
+    <button class="pwa-install" id="pwaBtn">INSTAL</button>
+    <button class="pwa-dismiss" onclick="dismissPWA()">Nanti</button>
+  </div>
+</div>
+
+<!-- ═══════ PAGES ═══════ -->
+
+<!-- HOME -->
+<div class="page active" id="page-home">
+  <div class="hero">
+    <img src="https://files.catbox.moe/w8waor.jpg" class="hero-photo" alt="Foto Kelas IX C" onerror="this.style.display='none'">
+    <div class="hero-content">
+      <h1>Kelas <span class="grd">IX C</span></h1>
+      <p class="hero-sub">SMP Negeri 1 Panggang · Gunungkidul<br>30 Anggota · 1 Keluarga Besar yang Solid</p>
+      <div class="hero-stats">
+        <div class="hstat"><div class="hstat-n">30</div><div class="hstat-l">Siswa</div></div>
+        <div class="hstat"><div class="hstat-n">5</div><div class="hstat-l">Pengurus</div></div>
+        <div class="hstat"><div class="hstat-n">2026</div><div class="hstat-l">Angkatan</div></div>
+      </div>
+      <div class="hero-btns">
+        <button class="btn btn-pri" onclick="goPage('anggota')"><i class="fas fa-users"></i> Lihat Anggota</button>
+        <button class="btn btn-out" onclick="goPage('galeri')"><i class="fas fa-images"></i> Galeri</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ANGGOTA -->
+<div class="page" id="page-anggota">
+  <div class="wrap">
+    <div class="sec-head"><h2>Anggota Kelas</h2><p>30 siswa-siswi hebat Kelas IX C SMP Negeri 1 Panggang</p><div class="sec-line"></div></div>
+    <div style="margin-bottom:1.35rem">
+      <input id="memberSearch" type="search" placeholder="🔍  Cari nama anggota..."
+        style="width:100%;background:var(--glass2);backdrop-filter:var(--blur);border:1px solid var(--border);color:var(--tw);padding:.85rem 1.75rem;border-radius:55px;font-size:.9rem;outline:none;font-family:inherit;transition:border .2s"
+        oninput="filterMembers(this.value)"
+        onfocus="this.style.borderColor='rgba(0,212,255,.4)'"
+        onblur="this.style.borderColor='var(--border)'">
+    </div>
+    <div class="member-grid" id="memberGrid"></div>
+  </div>
+</div>
+
+<!-- PENGURUS -->
+<div class="page" id="page-pengurus">
+  <div class="wrap">
+    <div class="sec-head"><h2>Pengurus Kelas</h2><p>Struktur pengurus Kelas IX C</p><div class="sec-line"></div></div>
+    <div class="glass-card" style="display:flex;align-items:center;gap:1.4rem;padding:1.4rem;margin-bottom:2rem;flex-wrap:wrap">
+      <img id="waliPhoto" src="https://files.catbox.moe/7q0fwf.jpg" style="width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid rgba(157,78,221,.5);flex-shrink:0" onerror="this.src='https://files.catbox.moe/7q0fwf.jpg'">
+      <div>
+        <div style="font-family:var(--font-title);font-size:1.15rem;font-weight:800;margin-bottom:.25rem">KUSDARYANTA, S.Pd.</div>
+        <div style="color:var(--tm);font-size:.85rem">Wali Kelas IX C · Guru Bahasa Indonesia</div>
+        <div style="color:var(--td);font-size:.75rem;margin-top:.2rem">Pengalaman mengajar lebih dari 20 tahun</div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:1.2rem" id="pengurusGrid"></div>
+  </div>
+</div>
+
+<!-- GALERI -->
+<div class="page" id="page-galeri">
+  <div class="wrap">
+    <div class="sec-head"><h2>Galeri Kelas</h2><p>Momen-momen indah Kelas IX C</p><div class="sec-line"></div></div>
+    <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.35rem;justify-content:center" id="galleryFilter">
+      <button class="gf-btn active" data-cat="all" style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">Semua</button>
+      <button class="gf-btn" data-cat="umum"         style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">📸 Umum</button>
+      <button class="gf-btn" data-cat="eskul"        style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">🏃 Eskul</button>
+      <button class="gf-btn" data-cat="karya-wisata" style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">🚌 Wisata</button>
+      <button class="gf-btn" data-cat="kegiatan"     style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">🎉 Kegiatan</button>
+      <button class="gf-btn" data-cat="prestasi"     style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">🏆 Prestasi</button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <!-- UPDATE 7: Tampil pesan kosong jika belum ada konten dari admin -->
+    <div id="galleryEmpty" style="display:none;text-align:center;padding:4rem 1rem;color:var(--td)">
+      <div style="font-size:3.5rem;margin-bottom:1rem">📸</div>
+      <p style="font-size:.95rem">Belum ada foto atau video.<br>Admin dapat menambahkan di panel admin.</p>
+    </div>
+  </div>
+</div>
+
+<!-- LAGU -->
+<div class="page" id="page-lagu">
+  <div class="wrap">
+    <div class="sec-head"><h2>Lagu Favorit</h2><p>Playlist lagu favorit Kelas IX C</p><div class="sec-line"></div></div>
+    <div id="laguList"></div>
+  </div>
+</div>
+
+<!-- JADWAL -->
+<div class="page" id="page-jadwal">
+  <div class="wrap">
+    <div class="sec-head"><h2>Jadwal Kelas</h2><p>Jadwal pelajaran dan piket Kelas IX C</p><div class="sec-line"></div></div>
+    <div style="display:flex;gap:.45rem;margin-bottom:1.35rem;flex-wrap:wrap" id="jadwalTabs">
+      <button class="jt active" data-day="0" style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">⭐ Senin</button>
+      <button class="jt" data-day="1" style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">🌠 Selasa</button>
+      <button class="jt" data-day="2" style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">🌌 Rabu</button>
+      <button class="jt" data-day="3" style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">🛸 Kamis</button>
+      <button class="jt" data-day="4" style="padding:.55rem 1.1rem;border-radius:50px;background:rgba(255,255,255,.07);border:1px solid var(--border);color:var(--td);font-size:.78rem;font-weight:600;cursor:pointer;transition:var(--t)">🌙 Jumat</button>
+    </div>
+    <div style="overflow-x:auto;border-radius:var(--r);border:1px solid var(--border)">
+      <table class="jadwal-table" id="jadwalTable"></table>
+    </div>
+    <div style="margin-top:2.25rem">
+      <h3 style="font-family:var(--font-title);font-weight:800;text-align:center;margin-bottom:1.25rem;font-size:1.2rem;background:var(--gp);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Jadwal Piket</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:1rem" id="piketGrid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- INFO -->
+<div class="page" id="page-info">
+  <div class="wrap">
+    <div class="sec-head"><h2>Informasi Kelas</h2><p>Profil dan kontak Kelas IX C</p><div class="sec-line"></div></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem">
+      <div class="glass-card" style="padding:1.4rem"><div style="font-size:2rem;margin-bottom:.8rem">🏫</div><h3 style="font-family:var(--font-title);font-size:.95rem;font-weight:800;margin-bottom:.5rem">Profil Sekolah</h3><p style="font-size:.83rem;color:var(--tm)"><b>Nama:</b> SMP Negeri 1 Panggang<br><b>Kelas:</b> IX C<br><b>Tahun Ajaran:</b> 2025/2026<br><b>Wali Kelas:</b> KUSDARYANTA, S.Pd.</p></div>
+      <div class="glass-card" style="padding:1.4rem"><div style="font-size:2rem;margin-bottom:.8rem">📍</div><h3 style="font-family:var(--font-title);font-size:.95rem;font-weight:800;margin-bottom:.5rem">Alamat</h3><p style="font-size:.83rem;color:var(--tm)">Panggang III, Giriharjo,<br>Kec. Panggang, Gunungkidul,<br>DIY 55872</p></div>
+      <div class="glass-card" style="padding:1.4rem"><div style="font-size:2rem;margin-bottom:.8rem">📱</div><h3 style="font-family:var(--font-title);font-size:.95rem;font-weight:800;margin-bottom:.5rem">Media Sosial</h3><div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem"><a href="https://www.tiktok.com/@_spensaga9c" target="_blank" rel="noopener" style="background:rgba(0,212,255,.1);padding:.5rem 1.1rem;border-radius:50px;color:var(--p);font-size:.82rem;display:inline-flex;align-items:center;gap:.4rem"><i class="fab fa-tiktok"></i> TikTok @_spensaga9c</a></div></div>
+      <div class="glass-card" style="padding:1.4rem"><div style="font-size:2rem;margin-bottom:.8rem">🔑</div><h3 style="font-family:var(--font-title);font-size:.95rem;font-weight:800;margin-bottom:.5rem">Panel Admin</h3><p style="font-size:.83rem;color:var(--tm);margin-bottom:.75rem">Kelola konten, upload foto/video, edit jadwal, tambah lagu.</p><a href="admin.html" style="background:var(--gp);color:#fff;padding:.6rem 1.25rem;border-radius:12px;font-size:.8rem;font-weight:700;display:inline-flex;align-items:center;gap:.4rem"><i class="fas fa-shield-alt"></i> Buka Admin</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-brand" id="secretTrigger">🎓 KELAS IX C</div>
+  <div class="footer-copy">© 2026 Crafted with ❤️ for Spensaga 9C</div>
+</footer>
+
+<!-- MEMBER MODAL -->
+<div class="modal-bg" id="memberModal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('memberModal')" aria-label="Tutup">✕</button>
+    <div class="modal-photo-wrap">
+      <img id="mPhoto" src="" alt="" onerror="this.src='https://files.catbox.moe/7q0fwf.jpg'">
+      <div class="modal-photo-overlay"></div>
+      <div style="position:absolute;bottom:1rem;left:1.25rem;right:1.25rem;z-index:2">
+        <div class="modal-photo-name" id="mName"></div>
+        <div class="modal-photo-role" id="mRole"></div>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-info">
+        <div class="mi"><span class="mi-k">ABSEN</span><span class="mi-v" id="mAbsen"></span></div>
+        <div class="mi"><span class="mi-k">HOBI</span><span class="mi-v" id="mHobi"></span></div>
+        <div class="mi"><span class="mi-k">CITA-CITA</span><span class="mi-v" id="mCita"></span></div>
+        <div class="mi"><span class="mi-k">BAKAT</span><span class="mi-v" id="mBakat"></span></div>
+        <div class="mi"><span class="mi-k">TIKTOK</span><span class="mi-v" id="mTiktok"></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- UPDATE 6: LIGHTBOX MODAL -->
+<div class="lightbox-bg" id="lightboxModal" role="dialog" aria-modal="true">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Tutup">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" onclick="lbNav(-1)" aria-label="Sebelumnya">‹</button>
+  <button class="lb-nav lb-next" id="lbNext" onclick="lbNav(1)"  aria-label="Berikutnya">›</button>
+  <div class="lightbox-inner">
+    <div class="lightbox-media"  id="lbMedia"></div>
+    <div class="lightbox-desc"   id="lbDesc"></div>
+  </div>
+</div>
+
+<script>
+'use strict';
+
+/* ════════════════════════════════════════════════════
+   UPDATE 2: DATA KELAS — semua dari JavaScript
+════════════════════════════════════════════════════ */
+const DP         = 'https://files.catbox.moe/7q0fwf.jpg';
+const CLASS_PHOTO= 'https://files.catbox.moe/w8waor.jpg';
+const BGM_URL    = 'https://files.catbox.moe/zdkr55.mp3';
+
+const MEMBERS = [
+  {no:1, name:'ALIFIA CANTIKA BANGUN PRAHESTI',jabatan:'Ketua Kelas', photo:DP,hobi:'Berorganisasi',    cita:'Pemimpin',         bakat:'Leadership',       tiktok:'-'},
+  {no:2, name:"ALYA NUR'AINI",                jabatan:'',            photo:DP,hobi:'Membaca',           cita:'Dokter',           bakat:'Menyanyi',          tiktok:'-'},
+  {no:3, name:'ARLISTA NURROHMAN',            jabatan:'',            photo:DP,hobi:'Melukis',           cita:'Guru',             bakat:'Seni Rupa',         tiktok:'-'},
+  {no:4, name:'ASSYIFA KHEINA RAMADHANI',     jabatan:'Sekretaris',  photo:DP,hobi:'Menulis',           cita:'Sekretaris',       bakat:'Administrasi',      tiktok:'-'},
+  {no:5, name:'AULIA NOVITASARI',             jabatan:'',            photo:DP,hobi:'Desain',            cita:'Arsitek',          bakat:'Menggambar',        tiktok:'-'},
+  {no:6, name:'AZHAR ROUF MAULANA',           jabatan:'',            photo:DP,hobi:'Coding',            cita:'Programmer',       bakat:'Game Dev',          tiktok:'-'},
+  {no:7, name:'AZZAHRA OKTAVIANDA SETYANINGRUM',jabatan:'',          photo:DP,hobi:'Psikologi',         cita:'Psikolog',         bakat:'Konseling',         tiktok:'-'},
+  {no:8, name:'BRIAN APRILLIO WILLIANDONO',   jabatan:'',            photo:DP,hobi:'Robotika',          cita:'Insinyur',         bakat:'Elektronika',       tiktok:'-'},
+  {no:9, name:'CELSHY ARUM SARI',             jabatan:'',            photo:DP,hobi:'Memasak',           cita:'Chef',             bakat:'Kuliner',           tiktok:'-'},
+  {no:10,name:'DEFRIKO AHMAD MAULANA',        jabatan:'',            photo:DP,hobi:'Latihan Militer',   cita:'Tentara',          bakat:'Atletik',           tiktok:'-'},
+  {no:11,name:'DIGKI REFAN ARYANTO',          jabatan:'',            photo:DP,hobi:'Membuat Konten',    cita:'Youtuber',         bakat:'Videografi',        tiktok:'-'},
+  {no:12,name:'ERIN ABNASARI',                jabatan:'',            photo:DP,hobi:'Menulis Artikel',   cita:'Jurnalis',         bakat:'Menulis Cerita',    tiktok:'-'},
+  {no:13,name:'FACHRA ALFIANA SULISTIYO',     jabatan:'',            photo:DP,hobi:'Bisnis Online',     cita:'Pengusaha',        bakat:'Kewirausahaan',     tiktok:'-'},
+  {no:14,name:'FYOREL OKTO MARDHANI',         jabatan:'',            photo:DP,hobi:'Bermain Gitar',     cita:'Musisi',           bakat:'Komposisi Musik',   tiktok:'-'},
+  {no:15,name:'IZZATUR RAHMAN STONER',        jabatan:'',            photo:DP,hobi:'Mengamati Bintang', cita:'Astronom',         bakat:'Ilmu Astronomi',    tiktok:'-'},
+  {no:16,name:'KIRANA ALAYKA ALKALIFI PUTRI', jabatan:'',            photo:DP,hobi:'Desain Grafis',     cita:'Designer',         bakat:'Fashion Design',    tiktok:'-'},
+  {no:17,name:'KRISTDANE ABIB DEXCO RAMADINATA',jabatan:'',          photo:DP,hobi:'Eksperimen Sains',  cita:'Ilmuwan',          bakat:'Penelitian',        tiktok:'-'},
+  {no:18,name:'MUHAMMAD NUR FATHIN',          jabatan:'Developer',   photo:DP,hobi:'Coding',            cita:'Web Developer',    bakat:'Web Development',   tiktok:'-'},
+  {no:19,name:'NURAIDA ULYA SHABRINA',        jabatan:'Bendahara 2', photo:DP,hobi:'Menghitung',        cita:'Akuntan',          bakat:'Keuangan',          tiktok:'-'},
+  {no:20,name:'OKTAVIANI',                    jabatan:'',            photo:DP,hobi:'Matematika',        cita:'Akuntan',          bakat:'Analisis Data',     tiktok:'-'},
+  {no:21,name:'PRIANDITA KHOIRUNNISA PUTRI',  jabatan:'Bendahara 1', photo:DP,hobi:'Keuangan',          cita:'Bankir',           bakat:'Manajemen',         tiktok:'-'},
+  {no:22,name:'PRIWANUKY ZHILAN SAIFI',       jabatan:'Wakil Ketua', photo:DP,hobi:'Berorganisasi',     cita:'Pengusaha',        bakat:'Kepemimpinan',      tiktok:'-'},
+  {no:23,name:'RADITYA BAYU NURRAHMAN',       jabatan:'',            photo:DP,hobi:'Basket',            cita:'Atlet',            bakat:'Olahraga',          tiktok:'-'},
+  {no:24,name:'RINDA FANI NAFTALENA',         jabatan:'',            photo:DP,hobi:'Membaca Novel',     cita:'Penulis',          bakat:'Menulis',           tiktok:'-'},
+  {no:25,name:'SELFI FEBRIANI',               jabatan:'',            photo:DP,hobi:'Memasak',           cita:'Chef',             bakat:'Kuliner',           tiktok:'-'},
+  {no:26,name:'TITO FANDY NUGROHO',           jabatan:'',            photo:DP,hobi:'Gaming',            cita:'Game Developer',   bakat:'Teknologi',         tiktok:'-'},
+  {no:27,name:'TRIATMOKO',                    jabatan:'',            photo:DP,hobi:'Olahraga',          cita:'Pelatih',          bakat:'Atletik',           tiktok:'-'},
+  {no:28,name:'TRISKA RAHMA SOLIKHA',         jabatan:'',            photo:DP,hobi:'Membaca Novel',     cita:'Penulis',          bakat:'Sastra',            tiktok:'-'},
+  {no:29,name:'YASINTA DEWI SITA',            jabatan:'',            photo:DP,hobi:'Menari',            cita:'Koreografer',      bakat:'Seni Tari',         tiktok:'-'},
+  {no:30,name:'YUNIATI',                      jabatan:'',            photo:DP,hobi:'Berkebun',          cita:'Petani Modern',    bakat:'Agrikultur',        tiktok:'-'},
+];
+
+const JABATAN_STYLE = {
+  'Ketua Kelas':{cls:'ketua',    icon:'👑',color:'#ffd700'},
+  'Wakil Ketua':{cls:'wakil',    icon:'⭐',color:'#00e5ff'},
+  'Sekretaris': {cls:'sekret',   icon:'📝',color:'#00ff88'},
+  'Bendahara 1':{cls:'bendahara',icon:'💰',color:'#ff9800'},
+  'Bendahara 2':{cls:'bendahara',icon:'💰',color:'#ff9800'},
+  'Developer':  {cls:'dev',      icon:'💻',color:'#c084fc'},
+};
+
+const JADWAL_DEFAULT = [
+  {hari:'Senin',emoji:'⭐',rows:[
+    {t:'07.00–07.40',m:'Upacara Bendera', br:false},{t:'07.40–08.20',m:'Bahasa Indonesia',br:false},
+    {t:'08.20–09.00',m:'Bahasa Indonesia',br:false},{t:'09.00–09.40',m:'Matematika',      br:false},
+    {t:'09.40–10.00',m:'Istirahat',       br:true }, {t:'10.00–10.40',m:'Matematika',      br:false},
+    {t:'10.40–11.20',m:'IPA',             br:false},{t:'11.20–12.00',m:'IPA',              br:false},
+    {t:'12.00–12.30',m:'Istirahat',       br:true }, {t:'12.30–13.10',m:'Penjaskes',        br:false},
+  ]},
+  {hari:'Selasa',emoji:'🌠',rows:[
+    {t:'07.00–07.40',m:'IPS',           br:false},{t:'07.40–08.20',m:'IPS',            br:false},
+    {t:'08.20–09.00',m:'Bahasa Inggris',br:false},{t:'09.00–09.40',m:'Bahasa Inggris', br:false},
+    {t:'09.40–10.00',m:'Istirahat',     br:true }, {t:'10.00–10.40',m:'PKN',            br:false},
+    {t:'10.40–11.20',m:'PKN',           br:false},{t:'11.20–12.00',m:'Agama',           br:false},
+    {t:'12.00–12.30',m:'Istirahat',     br:true }, {t:'12.30–13.10',m:'Agama',           br:false},
+  ]},
+  {hari:'Rabu',emoji:'🌌',rows:[
+    {t:'07.00–07.40',m:'Matematika',  br:false},{t:'07.40–08.20',m:'Matematika',  br:false},
+    {t:'08.20–09.00',m:'IPA',         br:false},{t:'09.00–09.40',m:'IPA',          br:false},
+    {t:'09.40–10.00',m:'Istirahat',   br:true }, {t:'10.00–10.40',m:'Seni Budaya', br:false},
+    {t:'10.40–11.20',m:'Seni Budaya', br:false},{t:'11.20–12.00',m:'Prakarya',     br:false},
+    {t:'12.00–12.30',m:'Istirahat',   br:true }, {t:'12.30–13.10',m:'Prakarya',     br:false},
+  ]},
+  {hari:'Kamis',emoji:'🛸',rows:[
+    {t:'07.00–07.40',m:'Bahasa Indonesia',br:false},{t:'07.40–08.20',m:'Bahasa Indonesia',br:false},
+    {t:'08.20–09.00',m:'Bahasa Inggris',  br:false},{t:'09.00–09.40',m:'Bahasa Inggris',  br:false},
+    {t:'09.40–10.00',m:'Istirahat',       br:true }, {t:'10.00–10.40',m:'BK',              br:false},
+    {t:'10.40–11.20',m:'TIK',             br:false},{t:'11.20–12.00',m:'TIK',             br:false},
+    {t:'12.00–12.30',m:'Istirahat',       br:true }, {t:'12.30–13.10',m:'IPS',              br:false},
+  ]},
+  {hari:'Jumat',emoji:'🌙',rows:[
+    {t:'07.00–07.40',m:'Tadarus / Apel', br:false},{t:'07.40–08.20',m:'Matematika',      br:false},
+    {t:'08.20–09.00',m:'Matematika',     br:false},{t:'09.00–09.40',m:'Bahasa Indonesia', br:false},
+    {t:'09.40–10.00',m:'Istirahat',      br:true }, {t:'10.00–10.40',m:'IPS',              br:false},
+    {t:'10.40–11.00',m:'Pulang',         br:true },
+  ]},
+];
+
+const PIKET_DEFAULT = [
+  {hari:'Senin',  names:['Alifia (1)','Alya (2)','Arlista (3)','Assyifa (4)','Aulia (5)','Azhar (6)']},
+  {hari:'Selasa', names:['Azzahra (7)','Brian (8)','Celshy (9)','Defriko (10)','Digki (11)','Erin (12)']},
+  {hari:'Rabu',   names:['Fachra (13)','Fyorel (14)','Izzatur (15)','Kirana (16)','Kristdane (17)','Muhammad (18)']},
+  {hari:'Kamis',  names:['Nuraida (19)','Oktaviani (20)','Priandita (21)','Priwanuky (22)','Raditya (23)','Rinda (24)']},
+  {hari:'Jumat',  names:['Selfi (25)','Tito (26)','Triatmoko (27)','Triska (28)','Yasinta (29)','Yuniati (30)']},
+];
+
+/* ── Helpers ── */
+function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function fmtDate(d){if(!d)return'—';try{return new Date(d).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'})}catch{return d}}
+function tryParse(k,fb){try{return JSON.parse(localStorage.getItem(k)||'null')||fb}catch{return fb}}
+function getMembers(){const ov=tryParse('9c_members',{});return MEMBERS.map(m=>Object.assign({},m,ov[m.no]||{}))}
+/* UPDATE 7: Galeri HANYA dari localStorage (admin upload), tidak ada default */
+function getGallery(){return tryParse('9c_gallery',[])}
+function getLagu(){return tryParse('9c_lagu',[])}
+function getJadwal(){return tryParse('9c_jadwal',JSON.parse(JSON.stringify(JADWAL_DEFAULT)))}
+function getPiket(){return tryParse('9c_piket',JSON.parse(JSON.stringify(PIKET_DEFAULT)))}
+/* UPDATE 4: Catat riwayat ke localStorage */
+function addHistory(type,desc,data){
+  const h=tryParse('9c_history',[]);
+  h.unshift({type,desc,data:data||{},ts:new Date().toISOString()});
+  if(h.length>200)h.length=200;
+  localStorage.setItem('9c_history',JSON.stringify(h));
+}
+
+/* ════════════════════════════════════════════════════
+   LOADING SCREEN
+════════════════════════════════════════════════════ */
+(function(){
+  var bar=document.getElementById('lsBar'),ls=document.getElementById('ls');
+  if(!ls)return;
+  var p=0,iv=setInterval(function(){
+    p+=Math.random()*22+8;if(p>=100){p=100;clearInterval(iv);hide();}
+    if(bar)bar.style.width=p+'%';
+  },110);
+  function hide(){if(ls._d)return;ls._d=true;if(bar)bar.style.width='100%';ls.style.transition='opacity .45s';ls.style.opacity='0';setTimeout(function(){ls.style.display='none';},460);}
+  setTimeout(hide,2600);
+})();
+
+/* ════════════════════════════════════════════════════
+   STARFIELD CANVAS BACKGROUND
+════════════════════════════════════════════════════ */
+(function(){
+  var c=document.getElementById('bgCanvas');if(!c)return;
+  var ctx=c.getContext('2d'),s=[],W,H;
+  function resize(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;}
+  function init(){s=[];for(var i=0;i<180;i++)s.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*.8+.2,o:Math.random(),sp:Math.random()*.008+.002,l:0});for(var i=0;i<55;i++)s.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.2+.6,o:Math.random(),sp:Math.random()*.012+.004,l:1});for(var i=0;i<12;i++)s.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+1.2,o:Math.random(),sp:Math.random()*.018+.006,l:2});}
+  function draw(){ctx.clearRect(0,0,W,H);s.forEach(function(a){a.o+=a.sp;if(a.o>1||a.o<0)a.sp=-a.sp;ctx.beginPath();ctx.arc(a.x,a.y,a.r,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,'+Math.max(0,Math.min(1,a.o))+')';ctx.fill();if(a.l===2&&a.o>.65){var f=(a.o-.65)*.4;ctx.strokeStyle='rgba(200,230,255,'+f+')';ctx.lineWidth=.4;ctx.beginPath();ctx.moveTo(a.x-a.r*4,a.y);ctx.lineTo(a.x+a.r*4,a.y);ctx.stroke();ctx.beginPath();ctx.moveTo(a.x,a.y-a.r*4);ctx.lineTo(a.x,a.y+a.r*4);ctx.stroke();}});requestAnimationFrame(draw);}
+  window.addEventListener('resize',function(){resize();init();});resize();init();draw();
+})();
+
+/* ════════════════════════════════════════════════════
+   NAVIGATION
+════════════════════════════════════════════════════ */
+function goPage(name){
+  document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active')});
+  var pg=document.getElementById('page-'+name);if(pg)pg.classList.add('active');
+  document.querySelectorAll('.bn').forEach(function(b){b.classList.toggle('active',b.dataset.page===name)});
+  if(name==='anggota')renderMembers();
+  if(name==='pengurus')renderPengurus();
+  if(name==='galeri')renderGallery();
+  if(name==='lagu')renderLagu();
+  if(name==='jadwal'){renderJadwal(currentDay);renderPiket();}
+  window.scrollTo({top:0,behavior:'smooth'});
+  history.replaceState(null,'','#'+name);
+}
+document.querySelectorAll('.bn').forEach(function(b){b.addEventListener('click',function(){goPage(this.dataset.page)})});
+
+/* Easter egg: klik footer/logo 5x → admin */
+var _ec=0;
+['secretTrigger','secretTriggerLS'].forEach(function(id){
+  var el=document.getElementById(id);if(!el)return;
+  el.addEventListener('click',function(){
+    _ec++;if(_ec>=5){window.location.href='admin.html';}
+    setTimeout(function(){_ec=0},3000);
+  });
+});
+
+/* ════════════════════════════════════════════════════
+   RENDER: MEMBERS
+════════════════════════════════════════════════════ */
+var _membersRendered=false;
+function renderMembers(list){
+  if(!list){list=getMembers();}
+  var grid=document.getElementById('memberGrid');if(!grid)return;
+  if(!list.length){grid.innerHTML='<p style="color:var(--td);grid-column:1/-1;text-align:center;padding:2rem">Tidak ada anggota ditemukan</p>';return;}
+  var df=document.createDocumentFragment();
+  list.forEach(function(m,i){
+    var rc='';if(m.jabatan==='Ketua Kelas')rc='ketua';else if(m.jabatan==='Wakil Ketua')rc='wakil';else if(m.jabatan==='Sekretaris')rc='sekret';else if(m.jabatan&&m.jabatan.includes('Bendahara'))rc='bendahara';else if(m.jabatan==='Developer')rc='dev';
+    var div=document.createElement('div');div.className='member-card';div.tabIndex=0;div.setAttribute('aria-label','Profil '+m.name);
+    div.addEventListener('click',function(){openMember(MEMBERS.indexOf(MEMBERS.find(function(x){return x.no===m.no})))});
+    div.addEventListener('keydown',function(e){if(e.key==='Enter')div.click()});
+    div.innerHTML='<div class="mc-photo-wrap"><img class="mc-photo" src="'+esc(m.photo||DP)+'" alt="'+esc(m.name)+'" loading="lazy" onerror="this.src=\''+DP+'\'"><div class="mc-frame"></div><span class="mc-no">#'+m.no+'</span></div><div class="mc-body"><div class="mc-name">'+esc(m.name)+'</div><div class="mc-role '+rc+'">'+esc(m.jabatan||'Anggota')+'</div></div>';
+    df.appendChild(div);
+  });
+  grid.innerHTML='';grid.appendChild(df);
+}
+function filterMembers(q){renderMembers(getMembers().filter(function(m){return m.name.toLowerCase().includes(q.toLowerCase())}))}
+
+function openMember(idx){
+  var ms=getMembers();var m=ms[idx]||ms.find(function(x){return x.no===idx+1});
+  if(!m)return;
+  document.getElementById('mPhoto').src=m.photo||DP;
+  document.getElementById('mName').textContent=m.name;
+  var jb=JABATAN_STYLE[m.jabatan];
+  document.getElementById('mRole').textContent=m.jabatan?(jb?jb.icon+' '+m.jabatan:m.jabatan):'🎓 Anggota';
+  document.getElementById('mAbsen').textContent='#'+m.no;
+  document.getElementById('mHobi').textContent=m.hobi||'—';
+  document.getElementById('mCita').textContent=m.cita||'—';
+  document.getElementById('mBakat').textContent=m.bakat||'—';
+  document.getElementById('mTiktok').textContent=(m.tiktok&&m.tiktok!=='-')?m.tiktok:'—';
+  document.getElementById('memberModal').classList.add('open');
+}
+
+/* ════════════════════════════════════════════════════
+   RENDER: PENGURUS
+════════════════════════════════════════════════════ */
+var _pengurusRendered=false;
+function renderPengurus(){
+  if(_pengurusRendered)return;_pengurusRendered=true;
+  var grid=document.getElementById('pengurusGrid');if(!grid)return;
+  var ms=getMembers().filter(function(m){return m.jabatan});
+  var df=document.createDocumentFragment();
+  ms.forEach(function(m,i){
+    var jb=JABATAN_STYLE[m.jabatan]||{cls:'dev',icon:'🎓',color:'#00d4ff'};
+    var div=document.createElement('div');div.className='glass-card';div.style.cssText='padding:1.4rem 1rem;text-align:center;cursor:pointer';
+    div.addEventListener('click',function(){openMember(MEMBERS.indexOf(MEMBERS.find(function(x){return x.no===m.no})))});
+    div.innerHTML='<img src="'+esc(m.photo||DP)+'" style="width:78px;height:78px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:2px solid rgba(0,212,255,.3);display:block" onerror="this.src=\''+DP+'\'"><div style="font-size:.8rem;font-weight:700;margin-bottom:.3rem;font-family:var(--font-title)">'+esc(m.name)+'</div><span style="font-size:.72rem;padding:.2rem .65rem;border-radius:14px;background:rgba(0,212,255,.1);border:1px solid rgba(0,212,255,.3);color:#00d4ff">'+jb.icon+' '+esc(m.jabatan)+'</span>';
+    df.appendChild(div);
+  });
+  grid.innerHTML='';grid.appendChild(df);
+}
+
+/* ════════════════════════════════════════════════════
+   RENDER: GALLERY — UPDATE 6 & 7
+════════════════════════════════════════════════════ */
+var currentCat='all';
+var _lbItems=[],_lbIdx=0;
+
+function renderGallery(cat){
+  cat=cat||currentCat;currentCat=cat;
+  var items=getGallery();
+  /* UPDATE 7: filter by cat */
+  var filtered=cat==='all'?items:items.filter(function(i){return i.cat===cat});
+  var grid=document.getElementById('galleryGrid');
+  var empty=document.getElementById('galleryEmpty');
+  if(!grid)return;
+  if(!filtered.length){grid.innerHTML='';if(empty)empty.style.display='block';return;}
+  if(empty)empty.style.display='none';
+  var catMap={'umum':'gi-cat-umum','eskul':'gi-cat-eskul','ujian':'gi-cat-ujian','karya-wisata':'gi-cat-wisata','kegiatan':'gi-cat-kegiatan','prestasi':'gi-cat-prestasi'};
+  var catLabel={'umum':'Umum','eskul':'Eskul','ujian':'Ujian','karya-wisata':'Wisata','kegiatan':'Kegiatan','prestasi':'Prestasi'};
+  var catColor={'umum':'#00d4ff','eskul':'#c084fc','ujian':'#ff9800','karya-wisata':'#00ff88','kegiatan':'#ff6b6b','prestasi':'#ffd700'};
+  var df=document.createDocumentFragment();
+  filtered.forEach(function(item,i){
+    var cc=catMap[item.cat]||'gi-cat-umum';
+    var cl=catLabel[item.cat]||item.cat||'Umum';
+    var col=catColor[item.cat]||'#00d4ff';
+    var dateStr=fmtDate(item.date);
+    var div=document.createElement('div');div.className='gallery-item';div.setAttribute('aria-label',item.title||'Foto');
+    /* UPDATE 6: klik → buka lightbox */
+    div.addEventListener('click',(function(idx){return function(){openLightbox(idx,filtered)}})(i));
+    div.innerHTML='<div class="gi-head">'+
+      '<img class="gi-img" src="'+esc(item.url)+'" alt="'+esc(item.title)+'" loading="lazy" onerror="this.style.display=\'none\'">'+
+      (item.is_video?'<video class="gi-video" src="'+esc(item.url)+'" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>':'')+
+      '<div class="gi-play-icon"><i class="fas '+(item.is_video?'fa-play-circle':'fa-expand')+'"></i></div>'+
+      '<span class="gi-cat '+cc+'">'+esc(cl)+'</span>'+
+      (item.is_video?'<span class="gi-live-badge">● LIVE</span>':'')+
+      '</div>'+
+      '<div class="gi-body"><div class="gi-title">'+esc(item.title||'Tanpa Judul')+'</div>'+(item.desc?'<div class="gi-desc">'+esc(item.desc)+'</div>':'')+
+      '</div><div class="gi-foot">'+
+      '<span class="gi-date"><i class="far fa-calendar"></i> '+dateStr+'</span>'+
+      '<span class="gi-tag" style="background:'+col+'22;border:1px solid '+col+'55;color:'+col+'">'+esc(cl)+'</span>'+
+      '</div>';
+    df.appendChild(div);
+  });
+  grid.innerHTML='';grid.appendChild(df);
+}
+
+document.querySelectorAll('.gf-btn').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.gf-btn').forEach(function(x){x.classList.remove('active');x.style.color='var(--td)';x.style.borderColor='var(--border)'});
+    this.classList.add('active');this.style.color='var(--p)';this.style.borderColor='rgba(0,212,255,.4)';
+    renderGallery(this.dataset.cat);
+  });
+});
+
+/* ════════════════════════════════════════════════════
+   LIGHTBOX — UPDATE 6
+════════════════════════════════════════════════════ */
+function openLightbox(idx,items){
+  _lbItems=items||getGallery();_lbIdx=Math.min(idx,_lbItems.length-1);
+  renderLightbox();
+  document.getElementById('lightboxModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeLightbox(){
+  document.getElementById('lightboxModal').classList.remove('open');
+  document.body.style.overflow='';
+  document.querySelectorAll('#lbMedia video').forEach(function(v){v.pause()});
+}
+function lbNav(dir){_lbIdx=(_lbIdx+dir+_lbItems.length)%_lbItems.length;renderLightbox()}
+function renderLightbox(){
+  var item=_lbItems[_lbIdx];if(!item)return;
+  var catColor={'umum':'#00d4ff','eskul':'#c084fc','ujian':'#ff9800','karya-wisata':'#00ff88','kegiatan':'#ff6b6b','prestasi':'#ffd700'};
+  var catLabel={'umum':'Umum','eskul':'Eskul','ujian':'Ujian','karya-wisata':'Wisata','kegiatan':'Kegiatan','prestasi':'Prestasi'};
+  var col=catColor[item.cat]||'#00d4ff';
+  var cl=catLabel[item.cat]||item.cat||'Umum';
+  var media=document.getElementById('lbMedia');
+  if(item.is_video){
+    media.innerHTML='<video src="'+esc(item.url)+'" controls autoplay muted loop playsinline style="width:100%;max-height:68vh;display:block;background:#000"></video>';
+  } else {
+    media.innerHTML='<img src="'+esc(item.url)+'" alt="'+esc(item.title||'')+'" style="width:100%;max-height:68vh;object-fit:contain;display:block" onerror="this.alt=\'Gagal memuat\'">'; 
+  }
+  document.getElementById('lbDesc').innerHTML=
+    '<div class="lb-title">'+esc(item.title||'Tanpa Judul')+'</div>'+
+    (item.desc?'<div class="lb-desc-text">'+esc(item.desc)+'</div>':'')+
+    '<div class="lb-meta">'+
+    (item.date?'<span class="lb-date"><i class="far fa-calendar"></i> '+fmtDate(item.date)+'</span>':'')+
+    '<span class="lb-cat-tag" style="background:'+col+'22;border:1px solid '+col+'55;color:'+col+'">'+esc(cl)+'</span>'+
+    '<span class="lb-counter">'+(_lbIdx+1)+' / '+_lbItems.length+'</span>'+
+    '</div>';
+  var showNav=_lbItems.length>1;
+  document.getElementById('lbPrev').style.display=showNav?'flex':'none';
+  document.getElementById('lbNext').style.display=showNav?'flex':'none';
+}
+document.getElementById('lightboxModal').addEventListener('click',function(e){if(e.target===this)closeLightbox()});
+document.addEventListener('keydown',function(e){
+  if(document.getElementById('lightboxModal').classList.contains('open')){
+    if(e.key==='ArrowLeft')lbNav(-1);else if(e.key==='ArrowRight')lbNav(1);else if(e.key==='Escape')closeLightbox();
+  } else if(document.getElementById('memberModal').classList.contains('open')){
+    if(e.key==='Escape')closeModal('memberModal');
+  }
+});
+
+/* ════════════════════════════════════════════════════
+   RENDER: LAGU — UPDATE 3 (built-in player, no external redirect)
+════════════════════════════════════════════════════ */
+var _activeLaguAudio=null;
+var _activeLaguVinyl=null;
+var _activeLaguBtn=null;
+
+function renderLagu(){
+  var el=document.getElementById('laguList');if(!el)return;
+  var data=getLagu();
+  var GENRE_ICON={pop:'🎵',indie:'🎸',rnb:'🎤',rock:'🤘',dangdut:'🎶',lainnya:'🎼'};
+  if(!data.length){el.innerHTML='<div class="lagu-empty"><div style="font-size:3.5rem;margin-bottom:1rem">🎵</div><p>Belum ada lagu.<br>Admin dapat menambahkan di panel admin.</p></div>';return;}
+  var df=document.createDocumentFragment();
+  data.forEach(function(l,i){
+    var div=document.createElement('div');div.className='lagu-item';
+    var audioId='lagu-audio-'+i;
+    var vinylId='lagu-vinyl-'+i;
+    var btnId='lagu-btn-'+i;
+    div.innerHTML=
+      '<div class="lagu-vinyl" id="'+vinylId+'"></div>'+
+      '<div class="lagu-info">'+
+        '<div class="lagu-title">'+esc(l.judul)+'</div>'+
+        '<div class="lagu-artist">'+esc(l.artis)+(l.genre?' · '+esc(l.genre):'')+'</div>'+
+        '<div class="lagu-by">Oleh '+esc(l.by||'Admin')+'</div>'+
+        '<div class="lagu-progress-wrap"><div class="lagu-progress-fill" id="lagu-prog-'+i+'"></div></div>'+
+      '</div>'+
+      '<button class="lagu-btn" id="'+btnId+'" aria-label="Putar lagu"><i class="fas fa-play"></i></button>'+
+      '<audio id="'+audioId+'" src="'+esc(l.link||'')+'" preload="none"></audio>';
+    df.appendChild(div);
+  });
+  el.innerHTML='';el.appendChild(df);
+  /* Attach events after render */
+  data.forEach(function(l,i){
+    var audio=document.getElementById('lagu-audio-'+i);
+    var vinyl=document.getElementById('lagu-vinyl-'+i);
+    var btn=document.getElementById('lagu-btn-'+i);
+    var prog=document.getElementById('lagu-prog-'+i);
+    if(!audio||!btn||!l.link)return;
+    btn.addEventListener('click',function(){
+      /* Stop other playing */
+      if(_activeLaguAudio&&_activeLaguAudio!==audio){
+        _activeLaguAudio.pause();_activeLaguAudio.currentTime=0;
+        if(_activeLaguVinyl)_activeLaguVinyl.classList.remove('playing');
+        if(_activeLaguBtn)_activeLaguBtn.innerHTML='<i class="fas fa-play"></i>';
+      }
+      if(audio.paused){
+        audio.play().catch(function(){showToast('⚠️ Gagal memutar. Periksa link lagu.')});
+        btn.innerHTML='<i class="fas fa-pause"></i>';
+        if(vinyl)vinyl.classList.add('playing');
+        _activeLaguAudio=audio;_activeLaguVinyl=vinyl;_activeLaguBtn=btn;
+      } else {
+        audio.pause();
+        btn.innerHTML='<i class="fas fa-play"></i>';
+        if(vinyl)vinyl.classList.remove('playing');
+      }
+    });
+    audio.addEventListener('timeupdate',function(){
+      if(audio.duration&&prog)prog.style.width=(audio.currentTime/audio.duration*100)+'%';
+    });
+    audio.addEventListener('ended',function(){
+      btn.innerHTML='<i class="fas fa-play"></i>';
+      if(vinyl)vinyl.classList.remove('playing');
+      if(prog)prog.style.width='0';
+    });
+  });
+}
+
+/* ════════════════════════════════════════════════════
+   JADWAL & PIKET
+════════════════════════════════════════════════════ */
+var today=new Date().getDay();
+var todayJadwal=(today>=1&&today<=5)?today-1:0;
+var currentDay=todayJadwal;
+
+function renderJadwal(dayIdx){
+  var table=document.getElementById('jadwalTable');if(!table)return;
+  var jadwal=getJadwal();var d=jadwal[dayIdx];if(!d)return;
+  var isToday=dayIdx===todayJadwal;
+  table.innerHTML='<thead><tr><th>Waktu</th><th>Mata Pelajaran'+(isToday?' <span class="today-badge">HARI INI</span>':'')+'</th></tr></thead><tbody>'+
+    d.rows.map(function(r){return'<tr'+(r.br?' class="jbreak"':'')+'><td class="jtime">'+esc(r.t)+'</td><td>'+esc(r.m)+'</td></tr>'}).join('')+
+  '</tbody>';
+}
+
+function renderPiket(){
+  var grid=document.getElementById('piketGrid');if(!grid)return;
+  var piket=getPiket();
+  var df=document.createDocumentFragment();
+  piket.forEach(function(p){
+    var div=document.createElement('div');div.className='glass-card';div.style.padding='1rem';
+    div.innerHTML='<div style="font-family:var(--font-title);font-size:.85rem;font-weight:800;color:var(--p);margin-bottom:.6rem">🧹 '+esc(p.hari)+'</div>'+
+      '<div style="display:flex;flex-wrap:wrap;gap:.3rem">'+p.names.map(function(n){return'<span style="background:rgba(0,212,255,.08);border:1px solid rgba(0,212,255,.2);color:var(--p);font-size:.65rem;padding:.18rem .55rem;border-radius:6px">'+esc(n)+'</span>'}).join('')+'</div>';
+    df.appendChild(div);
+  });
+  grid.innerHTML='';grid.appendChild(df);
+}
+
+document.querySelectorAll('.jt').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.jt').forEach(function(x){x.classList.remove('active');x.style.color='var(--td)';x.style.borderColor='var(--border)'});
+    this.classList.add('active');this.style.color='var(--p)';this.style.borderColor='rgba(0,212,255,.4)';
+    currentDay=+this.dataset.day;renderJadwal(currentDay);
+  });
+});
+
+/* ════════════════════════════════════════════════════
+   MUSIC PLAYER — UPDATE 3 (Vinyl draggable, built-in audio)
+════════════════════════════════════════════════════ */
+var music=document.getElementById('bgMusic');
+var vinyl=document.getElementById('vinylDisc');
+var mpFill=document.getElementById('mpFill');
+var musicPlaying=false;
+var isMini=false;
+
+document.getElementById('musicBtn').addEventListener('click',function(){
+  if(musicPlaying){
+    music.pause();this.innerHTML='<i class="fas fa-play"></i>';
+    if(vinyl)vinyl.classList.remove('playing');
+    document.getElementById('songHint').textContent='Ketuk untuk memutar';
+  } else {
+    music.play().catch(function(){showToast('⚠️ Ketuk lagi untuk memutar musik')});
+    this.innerHTML='<i class="fas fa-pause"></i>';
+    if(vinyl)vinyl.classList.add('playing');
+    document.getElementById('songHint').textContent='Sedang diputar ♪';
+  }
+  musicPlaying=!musicPlaying;
+});
+
+music.addEventListener('timeupdate',function(){
+  if(music.duration&&mpFill)mpFill.style.width=(music.currentTime/music.duration*100)+'%';
+});
+
+document.getElementById('musicCollapse').addEventListener('click',function(){
+  isMini=!isMini;
+  document.getElementById('musicPlayer').classList.toggle('mini',isMini);
+  this.textContent=isMini?'⬆':'⬇';
+});
+
+/* Draggable music player */
+(function(){
+  var el=document.getElementById('musicPlayer');if(!el)return;
+  var isDrag=false,sx,sy,sl,st;
+  function start(cx,cy){
+    isDrag=true;el.classList.add('dragging');
+    var r=el.getBoundingClientRect();sl=r.left;st=r.top;sx=cx;sy=cy;
+    el.style.right='auto';el.style.bottom='auto';el.style.left=sl+'px';el.style.top=st+'px';
+  }
+  function move(cx,cy){
+    if(!isDrag)return;
+    var nl=Math.max(0,Math.min(window.innerWidth-el.offsetWidth,sl+(cx-sx)));
+    var nt=Math.max(0,Math.min(window.innerHeight-el.offsetHeight,st+(cy-sy)));
+    el.style.left=nl+'px';el.style.top=nt+'px';
+  }
+  function end(){isDrag=false;el.classList.remove('dragging')}
+  el.addEventListener('mousedown',function(e){if(e.target.tagName!=='BUTTON')start(e.clientX,e.clientY)});
+  window.addEventListener('mousemove',function(e){move(e.clientX,e.clientY)});
+  window.addEventListener('mouseup',end);
+  el.addEventListener('touchstart',function(e){if(e.target.tagName!=='BUTTON')start(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
+  window.addEventListener('touchmove',function(e){if(isDrag)move(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
+  window.addEventListener('touchend',end);
+})();
+
+/* ════════════════════════════════════════════════════
+   MODAL
+════════════════════════════════════════════════════ */
+function closeModal(id){document.getElementById(id).classList.remove('open')}
+document.getElementById('memberModal').addEventListener('click',function(e){if(e.target===this)closeModal('memberModal')});
+
+/* ════════════════════════════════════════════════════
+   SCROLL TOP
+════════════════════════════════════════════════════ */
+var stBtn=document.getElementById('scrollTop');
+window.addEventListener('scroll',function(){stBtn.classList.toggle('show',window.scrollY>400)},{passive:true});
+stBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+/* ════════════════════════════════════════════════════
+   PWA
+════════════════════════════════════════════════════ */
+var dPwa=null;
+function dismissPWA(){localStorage.setItem('9c_pwa_no','1');document.getElementById('pwaBanner').classList.remove('show')}
+window.addEventListener('beforeinstallprompt',function(e){
+  e.preventDefault();dPwa=e;
+  if(!localStorage.getItem('9c_pwa_no'))setTimeout(function(){document.getElementById('pwaBanner').classList.add('show')},4500);
+});
+document.getElementById('pwaBtn').addEventListener('click',async function(){
+  if(!dPwa)return;dPwa.prompt();var r=await dPwa.userChoice;
+  if(r.outcome==='accepted'){dismissPWA();showToast('✅ Aplikasi terinstal!')}dPwa=null;
+});
+window.addEventListener('appinstalled',dismissPWA);
+
+/* ════════════════════════════════════════════════════
+   SERVICE WORKER
+════════════════════════════════════════════════════ */
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
+}
+
+/* ════════════════════════════════════════════════════
+   TOAST
+════════════════════════════════════════════════════ */
+function showToast(msg){
+  var t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
+  clearTimeout(t._t);t._t=setTimeout(function(){t.classList.remove('show')},3000);
+}
+
+/* ════════════════════════════════════════════════════
+   INIT
+════════════════════════════════════════════════════ */
+(function(){
+  renderMembers();
+  renderPengurus();
+  renderGallery();
+  renderLagu();
+  renderJadwal(currentDay);
+  renderPiket();
+  var hash=location.hash.replace('#','');
+  var valid=['home','anggota','pengurus','galeri','lagu','jadwal','info'];
+  if(hash&&valid.includes(hash))goPage(hash);
+})();
+</script>
+</body>
+</html>
